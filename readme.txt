@@ -1,3 +1,5 @@
+REPOSITORY ARCHIVED. 
+
 Evspot application - based on Nette Framework Sandbox
 ======================================================
 
